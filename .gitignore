@@ -1,0 +1,13 @@
+node_modules/
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.log
+*.zip
+*.crx
+*.pem
+.env*
+.DS_Store
